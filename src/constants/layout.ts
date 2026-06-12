@@ -8,16 +8,16 @@ export const Layout = {
   sidebarCollapsed: 80,
   sidebarExpanded: 320,
 
-  cardWidthMovie: 180,
-  cardHeightMovie: 270,
+  cardWidthMovie: 240,
+  cardHeightMovie: 180,
 
-  cardWidthFamily: 320,
-  cardHeightFamily: 180,
+  cardWidthFamily: 260,
+  cardHeightFamily: 195,
 
-  cardWidthContinue: 400,
-  cardHeightContinue: 225,
+  cardWidthContinue: 380,
+  cardHeightContinue: 215,
 
-  rowHeight: 300,
+  rowHeight: 240,
   rowGap: 24,
   cardGap: 16,
 

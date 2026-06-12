@@ -10,7 +10,7 @@ export type RootStackParamList = {
     startPositionMs?: number
   }
   MovieDetail: {mediaId: number}
-  SeriesDetail: {seriesId: number}
+  SeriesDetail: {seriesTitle: string}
   FamilyFolder: {folderPath: string; folderName: string}
 }
 

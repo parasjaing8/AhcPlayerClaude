@@ -12,6 +12,7 @@ export const FontSize = {
   cardTitle: 18,
   body: 16,
   caption: 14,
+  small: 12,
 } as const
 
 export const LineHeight = {
